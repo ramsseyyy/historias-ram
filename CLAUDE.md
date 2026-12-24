@@ -43,4 +43,6 @@ Canal de VARIEDAD: videos verticales de historias animadas en español de Méxic
 - La página de Facebook correcta en getBrandSettings es facebookData 1693316847193382 (Ramsseyyy, verificada el 2026-12-23). Si sale otro número, no publicar en Facebook y avisar.
 - Los videos y miniaturas van en `videos/`; Metricool los toma de https://raw.githubusercontent.com/ramsseyyy/historias-ram/main/videos/...
 - YouTube: tipo short, categoría FILM_ANIMATION, no hecho para niños. TikTok: marcar isAigc.
+- Programar YouTube, TikTok y Facebook en UNA sola publicación de Metricool (un createScheduledPost con los tres providers y youtubeData, tiktokData y facebookData), no una por red. Ramssey lo pidió el 2026-12-23 para gastar menos del límite gratis de 20 al mes, que se reinicia el día 1.
+- Si una red falla, volver a programar solo esa red.
 - Un video al día. Anotar en `historias/publicados.md` qué salió, dónde y cuándo, para no repetir.
