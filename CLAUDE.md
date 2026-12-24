@@ -40,6 +40,7 @@ Canal de VARIEDAD: videos verticales de historias animadas en español de Méxic
 
 ## Publicación (Metricool, marca 9206212, zona America/Mexico_City)
 - Redes de las historias: YouTube, TikTok y la página de Facebook Ramsseyyy. NUNCA publicar en Instagram (es personal) ni en la página de TAPORT.
+- La página de Facebook correcta en getBrandSettings es facebookData 1693316847193382 (Ramsseyyy, verificada el 2026-12-23). Si sale otro número, no publicar en Facebook y avisar.
 - Los videos y miniaturas van en `videos/`; Metricool los toma de https://raw.githubusercontent.com/ramsseyyy/historias-ram/main/videos/...
 - YouTube: tipo short, categoría FILM_ANIMATION, no hecho para niños. TikTok: marcar isAigc.
 - Un video al día. Anotar en `historias/publicados.md` qué salió, dónde y cuándo, para no repetir.
