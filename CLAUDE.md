@@ -1,6 +1,6 @@
 # Historias de Ram: guía para hacer cada video
 
-Videos verticales de terror y misterio en español de México, con muñecos de bloques hechos en 3D por código (three.js). Las historias son siempre originales: no copiar historias, personajes ni voces de otras personas.
+Canal de VARIEDAD: videos verticales de historias animadas en español de México (terror, comedia, tristeza, misterio y otros géneros), con muñecos de bloques hechos en 3D por código (three.js). Las historias son siempre originales: no copiar historias, personajes ni voces de otras personas.
 
 ## Estilo fijo
 - Protagonista: Ram (`motor/src/ram.js`): morenito, ojos negros, mechón rojo, capucha amarilla con olas de mar y "RAM" chico. No cambiar su diseño.
@@ -9,6 +9,11 @@ Videos verticales de terror y misterio en español de México, con muñecos de b
 - Subtítulos Poppins palabra por palabra, con color y brillo. Cada personaje que habla tiene su color. Nunca deben tapar bocas ni textos importantes.
 - Miniatura: nombre de la historia, "PARTE N" en amarillo y una pregunta. Va como último medio segundo del video.
 - Sin groserías, sangre ni suicidio. Variar mucho escenarios, estructura y sustos entre historias.
+
+## Géneros
+- El canal NO es solo de terror. Alternar géneros entre historias y no hacer dos seguidas del mismo, salvo las partes de una misma historia.
+- Ajustar a cada género la luz, la música, los colores de subtítulos y la actuación del narrador. Terror: oscuro y tenso. Comedia: colores vivos, ritmo rápido y remate. Tristeza: luz cálida, música suave y un final que conmueva. Misterio: intriga y pistas.
+- Los hashtags y la descripción van según el género; no poner #terror en las que no lo son.
 
 ## Voces (ElevenLabs, modelo eleven_v4, una sola toma)
 - Narrador: "Narrador Misterio Historias" `EPJrBC5z0grkRl2umx2Y`
