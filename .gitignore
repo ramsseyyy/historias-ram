@@ -1,0 +1,6 @@
+node_modules/
+sc5/
+*.wav
+app4.js
+__pycache__/
+m/
