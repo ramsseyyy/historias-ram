@@ -53,7 +53,7 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
 - Estas voces se eligieron por su descripción. Si Ramssey pide cambiar alguna, actualizar aquí.
 - La animación NO se hace con ElevenLabs; solo la voz.
 - Generar el narrador con TODO el guion (incluidas las frases de los personajes entre comillas) y aparte los personajes con [long pause] entre frases.
-- Descargar directo: `creative_get_flow_run_status` con los session_ids da `download_url`; bajar con curl (elevenlabsusercontent.com está permitido). Los tiempos por palabra vienen GRATIS en esa misma respuesta (`media[].words`); usar `creative_transcribe_audio` (unos 165 créditos) solo si faltan. A veces `words` no viene en tomas largas; entonces sí transcribir. Quitar de `n.json` las etiquetas entre corchetes.
+- Descargar directo: `creative_get_flow_run_status` con los session_ids da `download_url`; bajar con curl (elevenlabsusercontent.com está permitido). Los tiempos por palabra vienen GRATIS en esa misma respuesta (`media[].words`); usar `creative_transcribe_audio` (unos 165 créditos) solo si faltan. A veces `words` no viene en tomas largas; entonces sí transcribir. Quitar de `n.json` las etiquetas entre corchetes. Transcribir la mezcla final para revisarla marca unos 540 créditos (el 2026-12-24 la cuenta solo bajó unos 190).
 - Unir con `motor/unir.py CARPETA` y un `plan.json` (ejemplo en `historias/mama-esta-abajo/parte-2-plan.json`). Genera `audio/voz.mp3` y `audio/palabras.json`.
 - Gasto normal por video: unos 800 créditos en videos de 1:25; con 2 minutos y varias voces, calcular entre 1,300 y 2,000. Antes de generar, revisar el saldo con `account_get_usage`; si quedan menos de 2,000, no generar y avisar.
 

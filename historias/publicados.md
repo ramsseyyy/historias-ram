@@ -1,8 +1,12 @@
 # Publicados y programados
 - Mamá está abajo, Parte 1: YouTube, programado 2026-12-23 20:30. Facebook, programado 2026-12-23 20:35. TikTok: Ramssey pidió no publicarlo ahí.
-- Mamá está abajo, Parte 2: YouTube, TikTok y Facebook, programado 2026-12-24 19:00.
-- El faro que nunca se apaga, Partes 1, 2 y 3 (final): ya estaban en TikTok. YouTube y Facebook, programadas 2026-12-24 a las 13:00, 15:00 y 17:00.
+- Mamá está abajo, Parte 2: PUBLICADO 2026-12-24 19:00 en las tres redes. YouTube https://www.youtube.com/shorts/jdoACu-yTaw | TikTok https://www.tiktok.com/@ramssy.com/video/7723040860815772936 | Facebook https://facebook.com/reel/1696038302317006
+- Mamá está abajo, Parte 3 (FINAL): YouTube, TikTok y Facebook en una sola publicación, programado 2026-12-25 19:00. Falta confirmar enlaces. Historia terminada.
+- El faro que nunca se apaga, Partes 1, 2 y 3 (final): ya estaban en TikTok. YouTube y Facebook, PUBLICADAS 2026-12-24 a las 10:00, 12:30 y 15:30.
 
 ## Conteo de Metricool (plan gratis, 20 al mes)
 - Diciembre 2026: 5 publicaciones enviadas por separado (Parte 1: YouTube y Facebook; Parte 2: YouTube, TikTok y Facebook). Desde el video del 25 de diciembre van las tres redes en una sola. Anotar aquí cada envío para saber cómo las cuenta Metricool.
 - 2026-12-24: 3 envíos más (faro, Partes 1 a 3), cada uno con YouTube y Facebook juntos.
+- 2026-12-24: 1 aviso de texto en Facebook, puesto por Ramssey (16:15).
+- 2026-12-24: 1 envío con las tres redes juntas (Mamá está abajo, Parte 3, para el 25 de diciembre).
+- TOTAL de diciembre hasta aquí: 10 publicaciones contando la conjunta como una; 15 contando cada red. Todavía no pasa de 20 por red, así que aún no se sabe cómo las cuenta Metricool.
