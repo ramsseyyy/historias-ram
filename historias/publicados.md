@@ -1,7 +1,7 @@
 # Publicados y programados
 - Mamá está abajo, Parte 1: YouTube, programado 2026-12-23 20:30. Facebook, programado 2026-12-23 20:35. TikTok: Ramssey pidió no publicarlo ahí.
 - Mamá está abajo, Parte 2: PUBLICADO 2026-12-24 19:00 en las tres redes. YouTube https://www.youtube.com/shorts/jdoACu-yTaw | TikTok https://www.tiktok.com/@ramssy.com/video/7723040860815772936 | Facebook https://facebook.com/reel/1696038302317006
-- Mamá está abajo, Parte 3 (FINAL): YouTube, TikTok y Facebook en una sola publicación, programado 2026-12-25 19:00. Falta confirmar enlaces. Historia terminada.
+- Mamá está abajo, Parte 3 (FINAL): YouTube, TikTok y Facebook en una sola publicación, Ramssey pidió cambiarla a las 14:00 del 2026-12-25 con música dreamcore nueva (`videos/mama-esta-abajo-3-musica.mp4`). Falta confirmar enlaces. Historia terminada.
 - El faro que nunca se apaga, Partes 1, 2 y 3 (final): ya estaban en TikTok. YouTube y Facebook, PUBLICADAS 2026-12-24 a las 10:00, 12:30 y 15:30.
 
 ## Conteo de Metricool (plan gratis, 20 al mes)
