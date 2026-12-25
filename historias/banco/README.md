@@ -4,7 +4,6 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 
 | Orden | Historia | Género | Guion |
 |---|---|---|---|
-| 1 | En este pueblo todos dicen "la cucaracha" | Comedia musical | completo: `la-cucaracha.md` |
 | 2 | El señor del kilómetro 88, Parte 1 | Terror de carretera | completo: `kilometro-88.md` |
 | 3 | El señor del kilómetro 88, Parte 2 (final) | Terror de carretera | trama en el mismo archivo |
 | 4 | La bolsa de las bolsas | Comedia | completo: `bolsa-de-bolsas.md` |
@@ -18,6 +17,7 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 | 12 | El barco en la pared | Terror, leyenda de Veracruz | trama abajo |
 
 DESCARTADA, no hacer: "Mi perro sacó diez" (a Ramssey no le gustó, 2026-12-24).
+CANCELADA, no hacer: "En este pueblo todos dicen la cucaracha" (`la-cucaracha.md`). Ramssey la canceló el 2026-12-24 y pidió pasar directo al terror: el video del 26 de diciembre es "El señor del kilómetro 88, Parte 1", aunque el del 25 también sea de terror.
 
 Si se acaba el banco, inventar más con la misma mezcla: terror mexicano y comedia rápida, con alguna historia triste o de misterio.
 

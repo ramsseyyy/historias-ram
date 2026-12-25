@@ -1,3 +1,5 @@
+> CANCELADA por Ramssey el 2026-12-24. NO HACER.
+
 # En este pueblo todos dicen "la cucaracha" (comedia musical, una parte, unos 2:00)
 
 Pedido por Ramssey el 2026-12-24. Ya NO se usa la frase "menea tu chapa" en ninguna parte: todos dicen "la cucaracha".
