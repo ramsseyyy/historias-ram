@@ -53,14 +53,14 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
 - Estas voces se eligieron por su descripción. Si Ramssey pide cambiar alguna, actualizar aquí.
 - La animación NO se hace con ElevenLabs; solo la voz.
 - Generar el narrador con TODO el guion (incluidas las frases de los personajes entre comillas) y aparte los personajes con [long pause] entre frases.
-- Descargar directo: `creative_get_flow_run_status` con los session_ids da `download_url`; bajar con curl (elevenlabsusercontent.com está permitido). Los tiempos por palabra vienen GRATIS en esa misma respuesta (`media[].words`); usar `creative_transcribe_audio` (unos 165 créditos) solo si faltan.
+- Descargar directo: `creative_get_flow_run_status` con los session_ids da `download_url`; bajar con curl (elevenlabsusercontent.com está permitido). Los tiempos por palabra vienen GRATIS en esa misma respuesta (`media[].words`); usar `creative_transcribe_audio` (unos 165 créditos) solo si faltan. A veces `words` no viene en tomas largas; entonces sí transcribir. Quitar de `n.json` las etiquetas entre corchetes.
 - Unir con `motor/unir.py CARPETA` y un `plan.json` (ejemplo en `historias/mama-esta-abajo/parte-2-plan.json`). Genera `audio/voz.mp3` y `audio/palabras.json`.
 - Gasto normal por video: unos 800 créditos en videos de 1:25; con 2 minutos y varias voces, calcular entre 1,300 y 2,000. Antes de generar, revisar el saldo con `account_get_usage`; si quedan menos de 2,000, no generar y avisar.
 
 ## Pasos (en `motor/`)
 1. `npm install three@0.160 esbuild`. Instalar playwright para Python si falta.
 2. Voces y `unir.py` (arriba).
-3. Copiar el último `src/mainN.js` (hoy `main5.js`) a uno nuevo y escribir ahí las tomas: lista SHOTS con el segundo de inicio y la función; termina con 'final' y 'mini'. Escenarios en `src/casa.js` (recámara con clóset, pasillo y escalera, cocina, casa por fuera, sala con puerta); agregar los que pida la historia. Crear también su `indexN.html`, `shotN.py` y `prN.sh`.
+3. Copiar el último `src/mainN.js` (hoy `main6.js`, con `index6.html`, `shot7.py` y `pr7.sh`; el sonido es `audioG.py`, los subtítulos `subsG.py` y la miniatura `capT.py`) a uno nuevo y escribir ahí las tomas: lista SHOTS con el segundo de inicio y la función; termina con 'final' y 'mini'. Escenarios en `src/casa.js` (recámara con clóset, pasillo y escalera, cocina, casa por fuera, sala con puerta); agregar los que pida la historia. Crear también su `indexN.html`, `shotN.py` y `prN.sh`.
 4. `bash pr6.sh /tmp/prueba all` saca una imagen por toma: MIRARLAS todas y corregir antes del render. Fallas comunes: cabeza tapando la cara de otro, tomas muy oscuras, manos o brazos atravesados.
 5. `python3 render5.py 0 index5.html sc6` y `python3 render5.py 1 index5.html sc6` a la vez, en segundo plano (unos 20 minutos); esperar en primer plano.
 6. Sonido (`audioF.py`), subtítulos (`subsF.py`), miniatura (`capS.py`): copiar y ajustar tiempos.
