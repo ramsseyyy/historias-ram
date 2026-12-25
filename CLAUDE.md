@@ -75,6 +75,12 @@ Estilo dreamcore original: melodía lenta, apagada y temblorosa de fondo, silenc
 4. La voz debe entenderse siempre: si en los golpes queda a menos de 2 dB sobre lo demás, bajar efectos primero y golpes después.
 5. Variar también dónde caen el silencio y los golpes; no ponerlos siempre en el mismo segundo.
 
+## Música de los videos "En esta ciudad todos..." (pedida por Ramssey el 2026-12-25)
+Para toda historia con esa premisa (también "En este pueblo todos..."): indie soñadora original, SIN voz ni coros, con arpegio ondulante, bajo y batería suave. No usarla en terror ni en las demás comedias.
+1. `python3 musica_ciudad.py musica.wav --semilla ciudad-N --dur D [--entrada E] [--pausa P,Q] [--final F]`. Semilla nueva en cada video, anotada en `historias/publicados.md`. `pausa` = silencio de 1 a 1.5 s justo antes del giro; la música regresa completa en el segundo Q. `entrada` = cuando se plantea el problema; en comedia rápida, 3 a 6 s.
+2. Mezcla: quitar el colchón y la melodía del script de sonido y usar esta pista en su lugar, a `.30*rms(voz)`, con `duck` como en terror. La voz siempre se entiende.
+3. Es una composición propia: no usar, recortar, versionar ni calcar la melodía de ninguna canción comercial que sirva de referencia.
+
 ## Reglas
 - Nunca usar canciones comerciales, ni unos segundos: YouTube bloquea en todo el mundo los Shorts de más de 1 minuto que tengan un reclamo de Content ID. La música se hace con el motor, salvo grabaciones con licencia libre comprobada que Ramssey haya aprobado, con su crédito en la descripción.
 - Este repositorio es PÚBLICO: nunca guardar contraseñas, correos, teléfonos ni datos personales.
