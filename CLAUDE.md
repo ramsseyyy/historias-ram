@@ -67,6 +67,14 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
 7. `bash armar.sh SALIDA.mp4 MINIATURA.png sc6 mixF.wav subsF.ass`
 8. Revisar unos 30 fotogramas del video final. Los subtítulos no deben tapar bocas, el celular ni la miniatura.
 
+## Música de las historias de terror (aprobada por Ramssey el 2026-12-25)
+Estilo dreamcore original: melodía lenta, apagada y temblorosa de fondo, silencio y golpes graves en el giro. Usarla en TODAS las de terror, pero con una variante distinta en cada video. No usarla en comedia; en misterio o tristeza, solo si queda.
+1. `python3 musica_terror.py musica.wav --semilla HISTORIA-PARTE --dur D --silencio S --golpe G --fin-golpes F [--calma A,B] [--remate R]`. La semilla cambia tono, velocidad, acordes, melodía y golpes: usar una nueva por video y anotarla en `historias/publicados.md`. No repetir una ya usada ni reutilizar la pista de la Parte 3 de "Mamá está abajo".
+2. Tiempos según las palabras de la voz: `golpe` = segundo exacto del giro o susto mayor; `silencio` = 1 a 2 s antes; `fin-golpes` = unos 8 a 14 s después; `calma` = un abrazo o alivio, si lo hay; `remate` = pregunta final.
+3. En el script de sonido (copia de `audioG.py`) quitar el colchón y la melodía (`mus`) y cargar musica.wav en su lugar. Nivel: `mus*=.36*rms(voz)/rms(tramo de mus sin golpes)`; `duck=1-.3*np.clip(env/.05,0,1)`; efectos a `.22` en vez de `.30`. No volver a normalizar `mus` después.
+4. La voz debe entenderse siempre: si en los golpes queda a menos de 2 dB sobre lo demás, bajar efectos primero y golpes después.
+5. Variar también dónde caen el silencio y los golpes; no ponerlos siempre en el mismo segundo.
+
 ## Reglas
 - Nunca usar canciones comerciales, ni unos segundos: YouTube bloquea en todo el mundo los Shorts de más de 1 minuto que tengan un reclamo de Content ID. La música se hace con el motor, salvo grabaciones con licencia libre comprobada que Ramssey haya aprobado, con su crédito en la descripción.
 - Este repositorio es PÚBLICO: nunca guardar contraseñas, correos, teléfonos ni datos personales.
