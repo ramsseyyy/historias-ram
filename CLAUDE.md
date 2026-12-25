@@ -4,25 +4,58 @@ Canal de VARIEDAD: videos verticales de historias animadas en español de Méxic
 
 ## Estilo fijo
 - Protagonista: Ram (`motor/src/ram.js`): morenito, ojos negros, mechón rojo, capucha amarilla con olas de mar y "RAM" chico. No cambiar su diseño.
-- 1080x1920, 30 fps, más de un minuto (1:20 a 1:40).
-- Gancho en la primera frase, una duda a la mitad, final que deja pregunta. Cerrar con una pregunta grande y "PARTE N EN MI PERFIL" si continúa.
+- 1080x1920, 30 fps, unos 2 minutos (1:50 a 2:10). Ramssey lo pidió el 2026-12-24.
+- Cumplir la receta de abajo en TODOS los videos. Cerrar con una pregunta grande y "PARTE N EN MI PERFIL" si continúa.
 - Subtítulos Poppins palabra por palabra, con color y brillo. Cada personaje que habla tiene su color. Nunca deben tapar bocas ni textos importantes.
 - Miniatura: nombre de la historia, "PARTE N" en amarillo y una pregunta. Va como último medio segundo del video.
 - Sin groserías, sangre ni suicidio. Variar mucho escenarios, estructura y sustos entre historias.
 
+## Receta de cada video (pedida por Ramssey el 2026-12-24)
+1. Gancho viral en los primeros 2 segundos: una frase corta e imposible de ignorar, dicha desde el cuadro 1 y con la imagen más fuerte ya en movimiento. Sin saludo, sin título y sin silencio antes.
+2. Varios personajes que hablan: 3 o más, cada uno con su voz y su color de subtítulo.
+3. Preguntas que se contestan durante el video: la pregunta 1 se abre antes del segundo 15 y se contesta hacia la mitad; esa respuesta abre la pregunta 2, que se contesta casi al final.
+4. Giro de trama después del 70 %, con al menos dos pistas puestas antes para que quien repita el video las descubra.
+5. Gancho para el siguiente: el último segundo hablado abre una pregunta nueva. Si hay parte siguiente, "PARTE N MAÑANA"; si no, una frase de lo que viene mañana (solo si ese video ya está decidido en el banco).
+6. Música de fondo original todo el video, según el género, con un silencio corto justo antes del giro.
+7. Algo nuevo en pantalla (toma, ángulo, personaje o efecto): cada 2 a 4 segundos en terror; cada 1.5 a 2.5 en comedia.
+Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar, ritmo, tipo de susto y manera de empezar. YouTube puede quitar la monetización a canales con videos repetitivos o hechos con el mismo molde.
+
+## Banco de historias
+- `historias/banco/README.md` tiene el orden, las tramas y los guiones. Hacer la siguiente que no tenga [HECHA fecha] y marcarla al terminar.
+- Los guiones se pueden pulir para que quepan en 2 minutos, sin quitar gancho, preguntas, giro ni cierre.
+- Leyendas mexicanas (La Llorona, el jinete sin cabeza, fantasmas de carretera, la Mulata de Córdoba): usar la leyenda popular con trama propia. No traducir, resumir ni calcar videos de otros creadores.
+- Referencias que le gustan a Ramssey (solo por formato: 2:35 a 2:55, muñecos de bloques, premisa absurda o leyenda contada desde el segundo 0): Goopie, DreadLore, ZaneTV.
+
 ## Géneros
-- El canal NO es solo de terror. Alternar géneros entre historias y no hacer dos seguidas del mismo, salvo las partes de una misma historia.
+- El canal NO es solo de terror. Ramssey pidió más terror mexicano y comedia rápida: seguir el orden del banco, sin poner dos historias distintas del mismo género seguidas cuando se pueda.
 - Ajustar a cada género la luz, la música, los colores de subtítulos y la actuación del narrador. Terror: oscuro y tenso. Comedia: colores vivos, ritmo rápido y remate. Tristeza: luz cálida, música suave y un final que conmueva. Misterio: intriga y pistas.
 - Los hashtags y la descripción van según el género; no poner #terror en las que no lo son.
 
 ## Voces (ElevenLabs, modelo eleven_v4, una sola toma)
 - Narrador: "Narrador Misterio Historias" `EPJrBC5z0grkRl2umx2Y`
 - Mamás: Laura D `0TMU0XAYky7JI2rdHId5`
+- TERROR, usar siempre varias voces. Reparto:
+  - Tío Chuy, operador: ElAlejo72 `kvHjTqmtN4yjkKCpdjR6`
+  - Voz del radio (El Güero): Daniel MX `7S8nM4xjhEKF1aHYkfOi`, efecto `radio`
+  - El Señor del chaleco: Murdock `OLmSqlYzB06EIKJRy5b0`
+  - Abuela Chela: Azu `D3ws14YxTqcjPaXEOehR`
+  - Lupe, niña: Fatima `Gv4qRuow0ThL6P26RNii`
+  - La Llorona: Blue `xYrwTY3IRh6VBodoZUNN`, efecto `rio`
+  - Don Nacho, velador: Chente `UY4vHsWx1WaQ37YTyFW6`
+  - La Cabeza del jinete: Rogelio `gAbH1UmAjr4woIHKYwgX`
+  - El Cobrador de la caseta: Dylan Arony `1liNZqzlKTDkmMmX49Je`
+  - La Mulata: Angelica `twZzvyYIl5ntDHC1Vatv`
+- COMEDIA, voz tipo Roblox y rápida:
+  - Narrador: "Narrador Robot Historias" `xrvKDm3AVMCr1bsJbE1Q`, acelerado con `bash motor/rapido.sh ENTRADA.mp3 SALIDA.mp3` (velocidad 1.22). Los tiempos por palabra se dividen entre 1.22. A ese ritmo caben unas 420 palabras en 2 minutos; en terror, unas 320.
+  - Perro Frijol: Bobby `AMBVcbDUrtlxvHXHb36e` | Maestra: Yolanda `T2hVhY4eduzTokIkSWvV` | Rey Tóper: Teodoro `qiGfuDGw5IfZ7sLZHB6k` | Director y alcalde: Fausto `SbMj2UFx6WJvILenwe1D` | Toño: ChepeTuber `Z3Yo0ZDlF39g2TT3XYHx` | Abuela de comedia: Lupita `7oWaNuEsJgbzQDsg87PN`
+  - Los personajes también se aceleran un poco. Casi sin pausas entre frases; dejar respirar solo el remate.
+- fish.audio: Ramssey quiere usar sus voces de Roblox en la comedia, pero no está conectado y su plan gratis no permite uso comercial. No usarlo hasta que él confirme el plan de pago y la voz.
+- Estas voces se eligieron por su descripción. Si Ramssey pide cambiar alguna, actualizar aquí.
 - La animación NO se hace con ElevenLabs; solo la voz.
 - Generar el narrador con TODO el guion (incluidas las frases de los personajes entre comillas) y aparte los personajes con [long pause] entre frases.
-- Descargar directo: `creative_get_flow_run_status` con los session_ids da `download_url`; bajar con curl (elevenlabsusercontent.com está permitido). Los tiempos por palabra del narrador salen de `creative_transcribe_audio` (unos 165 créditos).
+- Descargar directo: `creative_get_flow_run_status` con los session_ids da `download_url`; bajar con curl (elevenlabsusercontent.com está permitido). Los tiempos por palabra vienen GRATIS en esa misma respuesta (`media[].words`); usar `creative_transcribe_audio` (unos 165 créditos) solo si faltan.
 - Unir con `motor/unir.py CARPETA` y un `plan.json` (ejemplo en `historias/mama-esta-abajo/parte-2-plan.json`). Genera `audio/voz.mp3` y `audio/palabras.json`.
-- Gasto normal por video: unos 800 créditos. Antes de generar, revisar el saldo con `account_get_usage`; si quedan menos de 2,000, no generar y avisar.
+- Gasto normal por video: unos 800 créditos en videos de 1:25; con 2 minutos y varias voces, calcular entre 1,300 y 2,000. Antes de generar, revisar el saldo con `account_get_usage`; si quedan menos de 2,000, no generar y avisar.
 
 ## Pasos (en `motor/`)
 1. `npm install three@0.160 esbuild`. Instalar playwright para Python si falta.
