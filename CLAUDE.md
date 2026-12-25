@@ -47,7 +47,7 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
   - La Mulata: Angelica `twZzvyYIl5ntDHC1Vatv`
 - COMEDIA, voz tipo Roblox y rápida:
   - Narrador: "Narrador Robot Historias" `xrvKDm3AVMCr1bsJbE1Q`, acelerado con `bash motor/rapido.sh ENTRADA.mp3 SALIDA.mp3` (velocidad 1.22). Los tiempos por palabra se dividen entre 1.22. A ese ritmo caben unas 420 palabras en 2 minutos; en terror, unas 320.
-  - Perro Frijol: Bobby `AMBVcbDUrtlxvHXHb36e` | Maestra: Yolanda `T2hVhY4eduzTokIkSWvV` | Rey Tóper: Teodoro `qiGfuDGw5IfZ7sLZHB6k` | Director y alcalde: Fausto `SbMj2UFx6WJvILenwe1D` | Toño: ChepeTuber `Z3Yo0ZDlF39g2TT3XYHx` | Abuela de comedia: Lupita `7oWaNuEsJgbzQDsg87PN`
+  - Esposa Mila: Betty `iV6xDQ4wcM3ZcXDx30GB` | Bebé Ramoncito: Lulu `CPv3Zr3CQCqE4ZzuCgBP` | Panadera, doctora o maestra: Yolanda `T2hVhY4eduzTokIkSWvV` | Rey Tóper: Teodoro `qiGfuDGw5IfZ7sLZHB6k` | Director y alcalde: Fausto `SbMj2UFx6WJvILenwe1D` | Toño: ChepeTuber `Z3Yo0ZDlF39g2TT3XYHx` | Abuela de comedia: Lupita `7oWaNuEsJgbzQDsg87PN`
   - Los personajes también se aceleran un poco. Casi sin pausas entre frases; dejar respirar solo el remate.
 - fish.audio: Ramssey quiere usar sus voces de Roblox en la comedia, pero no está conectado y su plan gratis no permite uso comercial. No usarlo hasta que él confirme el plan de pago y la voz.
 - Estas voces se eligieron por su descripción. Si Ramssey pide cambiar alguna, actualizar aquí.
@@ -68,6 +68,7 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
 8. Revisar unos 30 fotogramas del video final. Los subtítulos no deben tapar bocas, el celular ni la miniatura.
 
 ## Reglas
+- Nunca usar canciones comerciales, ni unos segundos: YouTube bloquea en todo el mundo los Shorts de más de 1 minuto que tengan un reclamo de Content ID. Toda la música se hace con el motor.
 - Este repositorio es PÚBLICO: nunca guardar contraseñas, correos, teléfonos ni datos personales.
 - Revisar `historias/` antes de escribir para no repetir ideas ni publicar dos veces.
 

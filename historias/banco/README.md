@@ -4,7 +4,7 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 
 | Orden | Historia | Género | Guion |
 |---|---|---|---|
-| 1 | Mi perro sacó diez | Comedia | completo: `perro-diez.md` |
+| 1 | En este pueblo todos dicen "menea tu chapa" | Comedia musical | completo: `menea-tu-chapa.md` |
 | 2 | El señor del kilómetro 88, Parte 1 | Terror de carretera | completo: `kilometro-88.md` |
 | 3 | El señor del kilómetro 88, Parte 2 (final) | Terror de carretera | trama en el mismo archivo |
 | 4 | La bolsa de las bolsas | Comedia | completo: `bolsa-de-bolsas.md` |
@@ -16,6 +16,8 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 | 10 | El tamalero que no puede frenar | Comedia | trama abajo |
 | 11 | La caseta que no cobra dinero | Terror de carretera, triste | trama abajo |
 | 12 | El barco en la pared | Terror, leyenda de Veracruz | trama abajo |
+
+DESCARTADA, no hacer: "Mi perro sacó diez" (a Ramssey no le gustó, 2026-12-24).
 
 Si se acaba el banco, inventar más con la misma mezcla: terror mexicano y comedia rápida, con alguna historia triste o de misterio.
 
