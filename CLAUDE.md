@@ -68,7 +68,7 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
 8. Revisar unos 30 fotogramas del video final. Los subtítulos no deben tapar bocas, el celular ni la miniatura.
 
 ## Reglas
-- Nunca usar canciones comerciales, ni unos segundos: YouTube bloquea en todo el mundo los Shorts de más de 1 minuto que tengan un reclamo de Content ID. Toda la música se hace con el motor.
+- Nunca usar canciones comerciales, ni unos segundos: YouTube bloquea en todo el mundo los Shorts de más de 1 minuto que tengan un reclamo de Content ID. La música se hace con el motor, salvo grabaciones con licencia libre comprobada que Ramssey haya aprobado, con su crédito en la descripción.
 - Este repositorio es PÚBLICO: nunca guardar contraseñas, correos, teléfonos ni datos personales.
 - Revisar `historias/` antes de escribir para no repetir ideas ni publicar dos veces.
 
