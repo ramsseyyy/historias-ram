@@ -16,6 +16,8 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 | 11 | La caseta que no cobra dinero | Terror de carretera, triste | trama abajo |
 | 12 | El barco en la pared | Terror, leyenda de Veracruz | trama abajo |
 
+EXTRA pedida por Ramssey el 2026-12-25: "Mamá está abajo, Parte 5" (pistas en `historias/mama-esta-abajo/parte-4.md`). Fecha por confirmar con él. Regla nueva: si la gente pide continuación de una historia, no cerrarla; seguirla hasta que ya no quieran.
+
 DESCARTADA, no hacer: "Mi perro sacó diez" (a Ramssey no le gustó, 2026-12-24).
 CANCELADA, no hacer: "En este pueblo todos dicen la cucaracha" (`la-cucaracha.md`). Ramssey la canceló el 2026-12-24 y pidió pasar directo al terror: el video del 26 de diciembre es "El señor del kilómetro 88, Parte 1", aunque el del 25 también sea de terror.
 

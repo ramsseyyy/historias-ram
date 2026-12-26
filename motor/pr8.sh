@@ -1,0 +1,1 @@
+cd /home/claude/historias-ram/motor; D=$1; shift; npx esbuild src/main7.js --bundle --outfile=app7.js --format=iife 2>&1 | grep -i error; mkdir -p $D; python3 shot8.py $D 300 "$@"; montage $D/*.jpg -tile ${COL:-6}x -geometry 300x533+4+4 -label '%f' $D.jpg; ls $D | wc -l

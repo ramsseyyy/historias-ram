@@ -60,7 +60,7 @@ Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar
 ## Pasos (en `motor/`)
 1. `npm install three@0.160 esbuild`. Instalar playwright para Python si falta.
 2. Voces y `unir.py` (arriba).
-3. Copiar el último `src/mainN.js` (hoy `main6.js`, con `index6.html`, `shot7.py` y `pr7.sh`; el sonido es `audioG.py`, los subtítulos `subsG.py` y la miniatura `capT.py`) a uno nuevo y escribir ahí las tomas: lista SHOTS con el segundo de inicio y la función; termina con 'final' y 'mini'. Escenarios en `src/casa.js` (recámara con clóset, pasillo y escalera, cocina, casa por fuera, sala con puerta); agregar los que pida la historia. Crear también su `indexN.html`, `shotN.py` y `prN.sh`.
+3. Copiar el último `src/mainN.js` (hoy `main7.js`, con `index7.html`, `shot8.py` y `pr8.sh`; el sonido es `audioH.py`, que ya usa la música dreamcore, los subtítulos `subsH.py` y la miniatura `capU.py`) a uno nuevo y escribir ahí las tomas: lista SHOTS con el segundo de inicio y la función; termina con 'final' y 'mini'. Escenarios en `src/casa.js` (recámara con clóset, pasillo y escalera, cocina, casa por fuera, sala con puerta); agregar los que pida la historia. Crear también su `indexN.html`, `shotN.py` y `prN.sh`.
 4. `bash pr6.sh /tmp/prueba all` saca una imagen por toma: MIRARLAS todas y corregir antes del render. Fallas comunes: cabeza tapando la cara de otro, tomas muy oscuras, manos o brazos atravesados.
 5. `python3 render5.py 0 index5.html sc6` y `python3 render5.py 1 index5.html sc6` a la vez, en segundo plano (unos 20 minutos); esperar en primer plano.
 6. Sonido (`audioF.py`), subtítulos (`subsF.py`), miniatura (`capS.py`): copiar y ajustar tiempos.
