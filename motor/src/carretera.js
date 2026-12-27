@@ -5,7 +5,7 @@ import {nube} from './casa.js';
 const bas=(o)=>new T.MeshBasicMaterial(o),lam=(o)=>new T.MeshLambertMaterial(o);const P=Math.PI;
 const nos=(m)=>{m.castShadow=false;m.receiveShadow=false;return m};
 // ---- personajes ----
-const cara=(p,s=1.24)=>{p.f.visible=false;const f=p.f=new T.Mesh(new T.PlaneGeometry(s,s),face('n'));f.position.set(0,.6,.665);p.head.add(f);p.face=(k,x=0,y=0)=>{p.f.material=face(k,0,x,y)};return p};
+export const cara=(p,s=1.24)=>{p.f.visible=false;const f=p.f=new T.Mesh(new T.PlaneGeometry(s,s),face('n'));f.position.set(0,.6,.665);p.head.add(f);p.face=(k,x=0,y=0)=>{p.f.material=face(k,0,x,y)};return p};
 export function mkTio(){const p=cara(person({s:1,skin:'#a96d43',shirt:'#8c2f2f',pants:'#2b3550',shoes:'#3a2a1c',style:'none',hair:'#1a100d'}));const h=p.head;
  rbox(1.5,.8,.4,'#1a100d',0,.75,-.56,h);[-1,1].forEach(d=>box(.1,.42,.5,'#1a100d',d*.69,.72,.2,h));
  rbox(1.52,.5,1.46,'#1f4f7a',0,1.34,-.02,h,.16);rbox(1.4,.12,.8,'#173b5c',0,1.17,.98,h,.05);rbox(.7,.32,.08,'#e9e2d0',0,1.36,.72,h,.03);
