@@ -4,7 +4,7 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 
 | Orden | Historia | Género | Guion |
 |---|---|---|---|
-| 2 | El señor del kilómetro 88, Parte 1 | Terror de carretera | completo: `kilometro-88.md` |
+| 2 | El señor del kilómetro 88, Parte 1 [HECHA 2026-12-25] | Terror de carretera | completo: `kilometro-88.md` |
 | 3 | El señor del kilómetro 88, Parte 2 (final) | Terror de carretera | trama en el mismo archivo |
 | 4 | La bolsa de las bolsas | Comedia | completo: `bolsa-de-bolsas.md` |
 | 5 | La Llorona dijo un nombre, Parte 1 | Terror, leyenda | completo: `llorona.md` |
