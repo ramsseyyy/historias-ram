@@ -20,6 +20,9 @@ Canal de VARIEDAD: videos verticales de historias animadas en español de Méxic
 7. Algo nuevo en pantalla (toma, ángulo, personaje o efecto): cada 2 a 4 segundos en terror; cada 1.5 a 2.5 en comedia.
 Es una lista de revisión, no una plantilla: cambiar escenarios, forma de contar, ritmo, tipo de susto y manera de empezar. YouTube puede quitar la monetización a canales con videos repetitivos o hechos con el mismo molde.
 
+## Storytelling obligatorio (pedido por Ramssey el 2026-12-26)
+Antes de escribir o pulir CUALQUIER guion, también los que ya están completos en el banco, leer `STORYTELLING.md`, llenar su mapa y pasar su revisión de 5 preguntas antes de generar la voz. Resumen: hechos + engaños en la entrada y el cuerpo + algo en juego antes del segundo 15 + olas de tensión con preguntas que se abren y se cierran + sello propio del canal. Se suma a la receta de arriba, no la reemplaza.
+
 ## Banco de historias
 - `historias/banco/README.md` tiene el orden, las tramas y los guiones. Hacer la siguiente que no tenga [HECHA fecha] y marcarla al terminar.
 - Los guiones se pueden pulir para que quepan en 2 minutos, sin quitar gancho, preguntas, giro ni cierre.
