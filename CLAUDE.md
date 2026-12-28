@@ -84,6 +84,10 @@ Para toda historia con esa premisa (también "En este pueblo todos..."): indie s
 2. Mezcla: quitar el colchón y la melodía del script de sonido y usar esta pista en su lugar, a `.30*rms(voz)`, con `duck` como en terror. La voz siempre se entiende.
 3. Es una composición propia: no usar, recortar, versionar ni calcar la melodía de ninguna canción comercial que sirva de referencia.
 
+## Música de comedia (2026-12-27)
+`python3 musica_comedia.py musica.wav --semilla X --dur D [--pausa P,Q;P,Q] [--marcha A,B] [--amor A,B] [--raro A]`: pizzicato, tuba y marimba originales. Semilla nueva en cada video, anotada en `publicados.md`. Las pausas van antes del giro y de los remates; `raro` deja solo una caja de música desde ese segundo, para un cierre misterioso. Mezcla a `.27*rms(voz)` y efectos a `.26` (ejemplo: `audioK.py`).
+Para comedia, copiar `main10.js` + `bolsa.js`, `index10.html`, `shot11.py`, `pr11.sh`, `audioK.py`, `subsK.py` y `capX.py`. Los letreros 3D (`letrero`) se acomodan solos para no salirse del cuadro.
+
 ## Reglas
 - Nunca usar canciones comerciales, ni unos segundos: YouTube bloquea en todo el mundo los Shorts de más de 1 minuto que tengan un reclamo de Content ID. La música se hace con el motor, salvo grabaciones con licencia libre comprobada que Ramssey haya aprobado, con su crédito en la descripción.
 - Este repositorio es PÚBLICO: nunca guardar contraseñas, correos, teléfonos ni datos personales.
