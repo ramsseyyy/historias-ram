@@ -11,7 +11,7 @@ export function face(kind,mm,lx=0,ly=0,cold=0){const key=[kind,mm,lx,ly].join();
  const E=[[318,470,-1],[706,470,1]];
  if(kind=='sombra'){c.shadowColor='#ff2a1a';E.forEach(([x,y])=>{for(let k=0;k<3;k++){c.shadowBlur=70;c.fillStyle='#ff4a34';c.beginPath();c.ellipse(x,y,64,78,0,0,7);c.fill()}c.shadowBlur=0;c.fillStyle='#fff3e0';c.beginPath();c.arc(x,y,20,0,7);c.fill()});c.shadowBlur=40;c.fillStyle='#ff4a34';c.beginPath();c.moveTo(210,650);c.quadraticCurveTo(512,940,814,650);c.quadraticCurveTo(512,820,210,650);c.fill();c.shadowBlur=0;c.strokeStyle='#160303';c.lineWidth=12;for(let i=1;i<12;i++){c.beginPath();c.moveTo(210+i*50,640);c.lineTo(230+i*47,900);c.stroke()}return}
  const small=['shock','blank','grin','fear'].includes(kind);
- if(kind=='closed'||kind=='tender'||kind=='brave')E.forEach(([x,y])=>{c.strokeStyle=I;c.lineWidth=30;c.beginPath();kind=='tender'?c.arc(x,y+40,84,3.5,5.92):c.arc(x,y-20,84,.4,2.74);c.stroke()});
+ if(['closed','tender','brave','sleep','sleeptalk'].includes(kind))E.forEach(([x,y])=>{c.strokeStyle=I;c.lineWidth=30;c.beginPath();kind=='tender'?c.arc(x,y+40,84,3.5,5.92):c.arc(x,y-20,84,.4,2.74);c.stroke()});
  else E.forEach(([x,y,d])=>{const w=small?112:104,h=small?132:122;c.fillStyle='#fff';c.beginPath();c.ellipse(x,y,w,h,0,0,7);c.fill();c.lineWidth=15;c.strokeStyle=I;c.stroke();
   const rx=small?(kind=='shock'||kind=='fear'?44:30):74,ry=small?(kind=='shock'||kind=='fear'?54:36):90,ax=x+lx*(w-rx-6)+(small?0:(lx?0:10)),ay=y+ly*(h-ry-6)+(ly||small?0:6);c.fillStyle='#09080d';c.beginPath();c.ellipse(ax,ay,rx,ry,0,0,7);c.fill();
   if(kind!='blank'&&kind!='grin'){c.fillStyle='#fff';c.beginPath();c.arc(ax+rx*.36,ay-ry*.4,rx*.3,0,7);c.fill();if(!small){c.beginPath();c.arc(ax-24,ay+36,11,0,7);c.fill()}}
@@ -25,6 +25,8 @@ export function face(kind,mm,lx=0,ly=0,cold=0){const key=[kind,mm,lx,ly].join();
  else if(kind=='grin'){c.beginPath();c.moveTo(150,610);c.quadraticCurveTo(512,760,874,610);c.quadraticCurveTo(800,930,512,935);c.quadraticCurveTo(224,930,150,610);c.fill();c.save();c.clip();c.fillStyle='#f6efdc';for(let i=0;i<14;i++){c.beginPath();c.roundRect(164+i*51,600,44,170-Math.abs(i-6.5)*8,10);c.fill();c.beginPath();c.roundRect(164+i*51,830-Math.abs(i-6.5)*14,44,150,10);c.fill()}c.restore();c.beginPath();c.moveTo(150,610);c.quadraticCurveTo(512,760,874,610);c.quadraticCurveTo(800,930,512,935);c.quadraticCurveTo(224,930,150,610);c.stroke()}
  else if(kind=='talk'||kind=='scream'){const h=kind=='talk'?56:100;c.beginPath();c.ellipse(512,760,h==56?86:104,h,0,0,7);c.fill();c.fillStyle='#e2554d';c.beginPath();c.ellipse(512,760+h*.55,56,h*.34,0,0,7);c.fill();if(mm){c.beginPath();c.ellipse(512,760,86,h,0,0,7);c.stroke()}}
  else if(kind=='shock'){c.beginPath();c.ellipse(512,780,58,78,0,0,7);c.fill()}
+ else if(kind=='sleep'){c.beginPath();c.ellipse(512,775,40,30,0,0,7);c.fill()}
+ else if(kind=='sleeptalk'){c.beginPath();c.ellipse(512,770,86,64,0,0,7);c.fill()}
  else if(kind=='fear'){c.beginPath();c.moveTo(396,790);for(let i=1;i<=6;i++)c.lineTo(396+i*39,790+(i%2?-26:20));c.stroke()}
  else if(kind=='worry'||kind=='sad'||kind=='closed'){c.beginPath();c.arc(512,850,96,3.8,5.62);c.stroke()}
  else if(kind=='blank'||kind=='firm'||kind=='brave'){c.beginPath();c.moveTo(430,765);c.lineTo(594,765);c.stroke()}
