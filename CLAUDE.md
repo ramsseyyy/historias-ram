@@ -100,4 +100,4 @@ Para comedia, copiar `main10.js` + `bolsa.js`, `index10.html`, `shot11.py`, `pr1
 - YouTube: tipo short, categoría FILM_ANIMATION, no hecho para niños. TikTok: marcar isAigc.
 - Programar YouTube, TikTok y Facebook en UNA sola publicación de Metricool (un createScheduledPost con los tres providers y youtubeData, tiktokData y facebookData), no una por red. Ramssey lo pidió el 2026-12-23 para gastar menos del límite gratis de 20 al mes, que se reinicia el día 1.
 - Si una red falla, volver a programar solo esa red.
-- Un video al día. Anotar en `historias/publicados.md` qué salió, dónde y cuándo, para no repetir.
+- Dos videos de Ram al día (Ramssey lo pidió el 2026-12-30; antes era uno): 1:00 p. m., historia del banco, y 7:00 p. m., la serie en curso o la siguiente del banco. De preferencia, géneros distintos. Los de Relámpago van en sus propias cuentas, nunca en las de Ram. Anotar en `historias/publicados.md` qué salió, dónde y cuándo, para no repetir.

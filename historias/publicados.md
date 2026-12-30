@@ -29,3 +29,7 @@
 
 ## Créditos de ElevenLabs
 - 2026-12-29: la Parte 7 gastó 1,156. Quedan 4,327 hasta que se renueven el 22 de enero de 2027. Con 1,100 a 1,300 por video alcanza para unos 2 o 3 más antes de llegar al mínimo de 2,000.
+- 2026-12-30: Ramssey recargó 44,000. Saldo: 48,327.
+
+## Corrección del conteo de Metricool (2026-12-30)
+- En el calendario hay 18 publicaciones de diciembre, con la Parte 7 incluida. Quedan 2: las de la 1:00 p. m. y las 7:00 p. m. del 31.
