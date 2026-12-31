@@ -18,7 +18,7 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 
 EXTRA pedida por Ramssey el 2026-12-25: "Mamá está abajo, Parte 5" (pistas en `historias/mama-esta-abajo/parte-4.md`). Fecha por confirmar con él. Regla nueva: si la gente pide continuación de una historia, no cerrarla; seguirla hasta que ya no quieran.
 
-EN CURSO: "Mamá está abajo". Parte 6 [HECHA 2026-12-28]. Parte 7 [HECHA 2026-12-29]. Sigue la Parte 8 para el 2026-12-31 (pistas en `../mama-esta-abajo/parte-7.md`); luego, La Llorona, Parte 1.
+EN CURSO: "Mamá está abajo". Parte 6 [HECHA 2026-12-28]. Parte 7 [HECHA 2026-12-29]. Parte 8 [HECHA 2026-12-30], para el 2026-12-31. SIGUE: "La Llorona dijo un nombre, Parte 1", prometida en el cierre de la Parte 8 para el 2027-01-01. La Parte 9 solo si la gente la pide (pistas en `../mama-esta-abajo/parte-8.md`).
 
 DESCARTADA, no hacer: "Mi perro sacó diez" (a Ramssey no le gustó, 2026-12-24).
 CANCELADA, no hacer: "En este pueblo todos dicen la cucaracha" (`la-cucaracha.md`). Ramssey la canceló el 2026-12-24 y pidió pasar directo al terror: el video del 26 de diciembre es "El señor del kilómetro 88, Parte 1", aunque el del 25 también sea de terror.
