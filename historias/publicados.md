@@ -12,7 +12,7 @@
 - Mamá está abajo, Parte 6: PUBLICADA 2026-12-29 16:03 en las tres redes (salió antes de las 19:00; Metricool 493001580). NO repetirla. YouTube https://www.youtube.com/shorts/PnQ7IniZMTI | TikTok https://www.tiktok.com/@ramssy.com/video/7724850675024284948 | Facebook https://facebook.com/reel/1193303793683232. Música: semilla mama-esta-abajo-6. Voces: narrador, Laura D, Fatima y Azu.
 - Mamá está abajo, Parte 7: PUBLICADA 2026-12-30 17:11 en las tres redes (Ramssey pidió adelantarla; Metricool 495153228). NO repetirla. YouTube https://www.youtube.com/shorts/60OlviU0NRk | TikTok https://www.tiktok.com/@ramssy.com/video/7725238618121406482 | Facebook https://facebook.com/reel/1430238242310415. Música: semilla mama-esta-abajo-7. Voces: narrador, Laura D y Fatima. Su cierre promete "PARTE 8 MAÑANA": el video de las 19:00 del 2026-12-31 TIENE que ser la Parte 8 (pistas en historias/mama-esta-abajo/parte-7.md).
 
-## Conteo de Metricool (plan gratis, 20 al mes)
+## Conteo de Metricool (HISTÓRICO: el plan ya es de paga desde el 2026-12-30, sin límite de 20; no seguir contando)
 - Diciembre 2026: 5 publicaciones enviadas por separado (Parte 1: YouTube y Facebook; Parte 2: YouTube, TikTok y Facebook). Desde el video del 25 de diciembre van las tres redes en una sola. Anotar aquí cada envío para saber cómo las cuenta Metricool.
 - 2026-12-24: 3 envíos más (faro, Partes 1 a 3), cada uno con YouTube y Facebook juntos.
 - 2026-12-24: 1 aviso de texto en Facebook, puesto por Ramssey (16:15).
