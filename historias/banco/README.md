@@ -7,7 +7,7 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 | 2 | El señor del kilómetro 88, Parte 1 [HECHA 2026-12-25] | Terror de carretera | completo: `kilometro-88.md` |
 | 3 | El señor del kilómetro 88, Parte 2 (final) [HECHA 2026-12-26] | Terror de carretera | guion en `../kilometro-88/parte-2-guion.txt` |
 | 4 | La bolsa de las bolsas [HECHA 2026-12-27] | Comedia | final en `../bolsa-de-bolsas/guion.md` |
-| 5 | La Llorona dijo un nombre, Parte 1 | Terror, leyenda | completo: `llorona.md` |
+| 5 | La Llorona dijo un nombre, Parte 1 [HECHA 2026-12-31] | Terror, leyenda | final en `../la-llorona/parte-1-guion.txt` |
 | 6 | La Llorona dijo un nombre, Parte 2 (final) | Terror, leyenda | trama en el mismo archivo |
 | 7 | La licuadora de mi abuela | Comedia | trama abajo |
 | 8 | El jinete toca una sola puerta, Parte 1 | Terror, leyenda | trama abajo |
@@ -18,7 +18,7 @@ Ideas ORIGINALES, inspiradas en leyendas mexicanas de dominio público y en humo
 
 EXTRA pedida por Ramssey el 2026-12-25: "Mamá está abajo, Parte 5" (pistas en `historias/mama-esta-abajo/parte-4.md`). Fecha por confirmar con él. Regla nueva: si la gente pide continuación de una historia, no cerrarla; seguirla hasta que ya no quieran.
 
-EN CURSO: "Mamá está abajo". Parte 6 [HECHA 2026-12-28]. Parte 7 [HECHA 2026-12-29]. Parte 8 [HECHA 2026-12-30], para el 2026-12-31. SIGUE: "La Llorona dijo un nombre, Parte 1", prometida en el cierre de la Parte 8 para el 2027-01-01. La Parte 9 solo si la gente la pide (pistas en `../mama-esta-abajo/parte-8.md`).
+EN CURSO: "Mamá está abajo". Parte 6 [HECHA 2026-12-28]. Parte 7 [HECHA 2026-12-29]. Parte 8 [HECHA 2026-12-30], para el 2026-12-31. "La Llorona dijo un nombre, Parte 1" [HECHA 2026-12-31], para el 2027-01-01. SIGUE: su Parte 2 (final), para el 2027-01-02 (pistas en `../la-llorona/parte-1.md`). La Parte 9 solo si la gente la pide (pistas en `../mama-esta-abajo/parte-8.md`).
 
 DESCARTADA, no hacer: "Mi perro sacó diez" (a Ramssey no le gustó, 2026-12-24).
 CANCELADA, no hacer: "En este pueblo todos dicen la cucaracha" (`la-cucaracha.md`). Ramssey la canceló el 2026-12-24 y pidió pasar directo al terror: el video del 26 de diciembre es "El señor del kilómetro 88, Parte 1", aunque el del 25 también sea de terror.
